@@ -1,0 +1,63 @@
+# Flutter
+app/.dart_tool/
+app/.flutter-plugins
+app/.flutter-plugins-dependencies
+app/.packages
+app/.pub-cache/
+app/build/
+app/android/build/
+app/coverage/
+app/.idea/
+app/.vscode/
+app/*.iml
+
+# Python
+server/.venv/
+server/.env
+__pycache__/
+*.py[cod]
+*.egg-info/
+server/.pytest_cache/
+server/.email-outbox/
+server/.mypy_cache/
+server/.ruff_cache/
+.coverage
+htmlcov/
+
+# Environment / secrets
+.env
+*.env
+!*.env.example
+
+# Docker
+pgdata/
+
+# Editors / OS
+.idea/
+.vscode/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Git
+*.orig
+*.rej
+
+# Release
+artifacts/
+app/android/key.properties
+app/android/app/release.keystore
+server/release_smoke.db
+deploy/.env.production
+deploy/certs/
+deploy/logs/
+deploy/backups/
+*.pem
+*.apk
+*.aab
+*.jks
+*.keystore
+*.p12
+*.pfx
+*.crt
+*.cer

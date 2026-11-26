@@ -1,0 +1,1 @@
+enum DocumentFormat { txt, docx }
